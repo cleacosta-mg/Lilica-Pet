@@ -10,15 +10,16 @@
     <meta name="description"
         content="Pet Shop Lilica Pet - Banho e Tosa, Consulta Veterinária, Loja Pet e muito carinho para o seu melhor amigo.">
 
-    <link rel="icon" href="imagens/logo lilica pet.png">
+    <link rel="icon" href="imagens/logo.png">
 
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Nunito:wght@700;800&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Nunito:wght@700;800&display=swap"
         rel="stylesheet">
 
+    <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
 
 </head>
@@ -31,17 +32,23 @@
 
         <div class="container">
 
+            <!-- Logo -->
+
             <a href="#home" class="logo">
 
-                <img src="imagens/logo lilica pet.png" alt="Logo Lilica pet">
+                <img src="imagens/logo.png" alt="Logo Pet">
 
             </a>
 
-            <button class="menu-toggle" aria-label="Abrir menu">
+            <!-- Menu Mobile -->
 
-                  ☰
+            <button class="menu-toggle" aria-label="Abrir Menu">
+
+                ☰
 
             </button>
+
+            <!-- Menu -->
 
             <nav class="menu">
 
@@ -63,9 +70,13 @@
 
             </nav>
 
-            <a href="https://wa.me/5547999999999" target="_blank" class="btn-menu">
+            <!-- Botão WhatsApp -->
 
-             Agende pelo WhatsApp
+            <a href="https://wa.me/5547999999999"
+                target="_blank"
+                class="btn-menu">
+
+                Agende pelo WhatsApp
 
             </a>
 
@@ -75,53 +86,40 @@
 
     <!-- ================= HERO ================= -->
 
-    <section id="home" class="hero">
+<section id="home" class="hero">
 
-        <img src="imagens/banner-principal.png" alt="Banner Lilica Pet">
+  <picture>
+    <source media="(max-width: 768px)" srcset="imagens/banner-celular.png">
 
-        <div class="hero-overlay">
+    <img src="imagens/banner-principal.png" alt="Banner Lilica Pet">
+    
+  </picture>
 
-            <div class="container">
+  <div class="hero-overlay">
+    <div class="container">
+      <div class="hero-texto">
+        <h1>O melhor cuidado para quem faz parte da sua família.</h1>
 
-                <div class="hero-texto">
+        <p>
+          Banho e Tosa • Consulta Veterinária • Loja Pet
+          <br><br>
+          Muito carinho para o seu melhor amigo.
+        </p>
 
-                    <h1>
+        <div class="hero-botoes">
+          <a href="https://wa.me/5547999999999" class="btn-principal">
+            Agendar Agora
+          </a>
 
-                        O melhor cuidado para quem faz parte da sua família.
-
-                    </h1>
-
-                    <p>
-
-                        Banho e Tosa • Consulta Veterinária • Loja Pet 
-                     <br><br>
-                        Muito carinho para o seu melhor amigo.
-
-                    </p>
-
-                   <div class="hero-botoes">
-
-                     <a href="https://wa.me/5547999999999" target="_blank" class="btn-principal">
-
-                         Agendar Agora
-
-                     </a>
-
-                        <a href="#servicos" class="btn-secundario">
-
-                            Conheça os Serviços
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
+          <a href="#servicos" class="btn-secundario">
+            Conheça os Serviços
+          </a>
         </div>
+      </div>
+    </div>
+  </div>
 
-    </section>
+</section>
 
     <!-- ================= SOBRE ================= -->
 
@@ -131,7 +129,8 @@
 
             <div class="sobre-imagem">
 
-                <img src="imagens/nossa-historia.jpeg" alt="Nossa História">
+                <img src="imagens/nossa-historia.jpeg"
+                    alt="Nossa História">
 
             </div>
 
@@ -152,54 +151,60 @@
                 <p>
 
                     A Lilica Pet nasceu inspirada na nossa querida Shih Tzu Lilica.
+
                     Mais do que um pet shop, criamos um ambiente acolhedor,
-                    moderno e preparado para oferecer carinho, segurança e um
-                    atendimento totalmente humanizado.
+
+                    moderno e preparado para oferecer carinho, segurança
+
+                    e um atendimento totalmente humanizado.
 
                 </p>
 
                 <p>
 
-                    Cada pet é recebido como parte da nossa família, sempre
-                    com muito respeito, dedicação e amor em cada atendimento.
-                    
-                    </p>
-                    
-                    <div class="indicadores">
-                    
-                        <div class="card-indicador">
-                    
-                            <h3 class="contador" data-target="1500">0</h3>
-                    
-                            <p>Pets Atendidos</p>
-                    
-                        </div>
-                    
-                        <div class="card-indicador">
-                    
-                            <h3 class="contador estrelas" data-target="5">0</h3>
-                    
-                            <p>Avaliação dos Clientes</p>
-                    
-                        </div>
-                    
-                        <div class="card-indicador">
-                    
-                            <h3 class="contador" data-target="100">0</h3>
-                    
-                            <p>Atendimento Humanizado</p>
-                    
-                        </div>
-                    
-                    </div>
-                    
-                    </div>
-                    
-                    </div>
-                    
-                    </section>
+                    Cada pet é recebido como parte da nossa família,
 
-<!-- ================= SERVIÇOS ================= -->
+                    sempre com muito respeito, dedicação e amor.
+
+                </p>
+
+                <div class="indicadores">
+
+                    <div class="card-indicador">
+
+                        <h3 class="contador" data-target="1500">0</h3>
+
+                        <p>Pets Atendidos</p>
+
+                    </div>
+
+                    <div class="card-indicador">
+
+                        <h3 class="contador estrelas"
+                            data-target="5">0</h3>
+
+                        <p>Avaliação dos Clientes</p>
+
+                    </div>
+
+                    <div class="card-indicador">
+
+                        <h3 class="contador"
+                            data-target="100">0</h3>
+
+                        <p>Atendimento Humanizado</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SERVIÇOS ================= -->
 
 <section id="servicos" class="servicos">
 
@@ -210,7 +215,9 @@
             <span>Nossos Serviços</span>
 
             <h2>
+
                 Tudo que seu pet precisa em um único lugar.
+
             </h2>
 
         </div>
@@ -228,13 +235,15 @@
                     <h3>Banho e Tosa</h3>
 
                     <p>
-                        Banho premium, hidratação,
-                        tosa higiênica e estética realizada
-                        por profissionais especializados.
+
+                        Banho premium, hidratação, tosa higiênica e estética realizada por profissionais especializados.
+
                     </p>
 
                     <a href="#contato">
+
                         Saiba Mais
+
                     </a>
 
                 </div>
@@ -252,12 +261,15 @@
                     <h3>Consulta Veterinária</h3>
 
                     <p>
-                        Atendimento veterinário com muito carinho,
-                        acompanhamento preventivo e orientação completa.
+
+                        Atendimento veterinário com muito carinho, acompanhamento preventivo e orientação completa.
+
                     </p>
 
                     <a href="#contato">
+
                         Saiba Mais
+
                     </a>
 
                 </div>
@@ -268,20 +280,22 @@
 
             <article class="card" id="loja">
 
-                <img src="imagens/loja-pet.jpeg" alt="Loja Pet">
+                <img src="imagens/loja.jpeg" alt="Loja Pet">
 
                 <div class="card-texto">
 
                     <h3>Loja Pet</h3>
 
                     <p>
-                        Rações, brinquedos,
-                        acessórios, petiscos
-                        e produtos das melhores marcas.
+
+                        Rações, brinquedos, acessórios, petiscos e produtos das melhores marcas.
+
                     </p>
 
                     <a href="#contato">
+
                         Saiba Mais
+
                     </a>
 
                 </div>
@@ -294,255 +308,336 @@
 
 </section>
 
-    <!-- ================= GALERIA ================= -->
+<!-- ================= GALERIA ================= -->
 
-    <section id="galeria" class="galeria">
+<section id="galeria" class="galeria">
 
-        <div class="container">
+    <div class="container">
 
-            <div class="titulo">
+        <div class="titulo">
 
-                <span>Galeria</span>
+            <span>Galeria</span>
 
-                <h2>
-                    Alguns dos nossos clientes de quatro patas
-                </h2>
+            <h2>
+
+                Alguns dos nossos clientes de quatro patas
+
+            </h2>
+
+            <p>
+
+                Cada pet recebe muito carinho, cuidado e atenção em todos os atendimentos.
+
+            </p>
+
+        </div>
+
+        <div class="grid-galeria">
+
+            <img src="imagens/shihtzu.jpeg" alt="Shih Tzu">
+
+            <img src="imagens/golden.jpeg" alt="Golden Retriever">
+
+            <img src="imagens/husky.jpeg" alt="Husky Siberiano">
+
+            <img src="imagens/poodle.jpeg" alt="Poodle">
+
+            <img src="imagens/persa.jpeg" alt="Gato Persa">
+
+            <img src="imagens/salsicha.jpeg" alt="Salsicha">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= DEPOIMENTOS ================= -->
+
+<section id="depoimentos" class="depoimentos">
+
+    <div class="container">
+
+        <div class="titulo">
+
+            <span>Avaliações</span>
+
+            <h2>
+
+                O carinho dos nossos clientes
+
+            </h2>
+
+        </div>
+
+        <div class="cards-depoimentos">
+
+            <article class="depoimento">
+
+                <img src="imagens/cliente1.jpeg" alt="Cliente">
+
+                <h3>Mariana Oliveira</h3>
+
+                <div class="estrelas">★★★★★</div>
 
                 <p>
-                    Cada pet recebe muito carinho, cuidado e atenção em todos os atendimentos.
+
+                    Atendimento impecável. Meu cachorro saiu lindo e muito feliz.
+
                 </p>
 
-            </div>
+            </article>
 
-            <div class="grid-galeria">
+            <article class="depoimento">
 
-                <img src="imagens/shih-tzu.jpeg" alt="Shih Tzu">
+                <img src="imagens/cliente2.jpeg" alt="Cliente">
 
-                <img src="imagens/golden.jpeg" alt="Golden Retriever">
+                <h3>Carlos Henrique</h3>
 
-                <img src="imagens/husky.jpeg" alt="Husky Siberiano">
+                <div class="estrelas">★★★★★</div>
 
-                <img src="imagens/poodle.jpeg" alt="Poodle">
+                <p>
 
-                <img src="imagens/persa.jpeg" alt="Gato Persa">
+                    Excelente equipe. Muito carinho e profissionalismo.
 
-                <img src="imagens/dachshund.jpeg" alt="Dachshund">
+                </p>
 
-            </div>
+            </article>
+
+            <article class="depoimento">
+
+                <img src="imagens/cliente3.jpeg" alt="Cliente">
+
+                <h3>Fernanda Souza</h3>
+
+                <div class="estrelas">★★★★★</div>
+
+                <p>
+
+                    Ambiente lindo, limpo e muito organizado.
+
+                </p>
+
+            </article>
+
+            <article class="depoimento">
+
+                <img src="imagens/cliente4.jpeg" alt="Cliente">
+
+                <h3>Juliana Martins</h3>
+
+                <div class="estrelas">★★★★★</div>
+
+                <p>
+
+                    Atendimento nota mil. Recomendo para todos.
+
+                </p>
+
+            </article>
+
+            <article class="depoimento">
+
+                <img src="imagens/cliente5.jpeg" alt="Cliente">
+
+                <h3>Ricardo Alves</h3>
+
+                <div class="estrelas">★★★★★</div>
+
+                <p>
+
+                    O melhor pet shop da cidade.
+
+                </p>
+
+            </article>
+
+            <article class="depoimento">
+
+                <img src="imagens/cliente6.jpeg" alt="Cliente">
+
+                <h3>Patrícia Lima</h3>
+
+                <div class="estrelas">★★★★★</div>
+
+                <p>
+
+                    Meu pet ama vir para a Lilica Pet.
+
+                </p>
+
+            </article>
 
         </div>
 
-    </section>
+    </div>
 
-    <!-- ================= DEPOIMENTOS ================= -->
+</section>
 
-    <section id="depoimentos" class="depoimentos">
+<!-- ================= CONTATO ================= -->
 
-        <div class="container">
+<section id="contato" class="contato">
 
-            <div class="titulo">
+    <div class="container">
 
-                <span>Avaliações</span>
+        <div class="titulo">
 
-                <h2>
+            <span>Contato</span>
 
-                    O carinho dos nossos clientes
+            <h2>
 
-                </h2>
+                Agende um atendimento
 
-            </div>
-
-            <div class="cards-depoimentos">
-
-                <article class="depoimento">
-
-                    <img src="imagens/cliente1.jpeg" alt="Cliente">
-
-                    <h3>Mariana Oliveira</h3>
-
-                    <div class="estrelas">★★★★★</div>
-
-                    <p>
-
-                        Atendimento impecável. Meu cachorro saiu lindo e muito feliz.
-
-                    </p>
-
-                </article>
-
-                <article class="depoimento">
-
-                    <img src="imagens/cliente2.jpeg" alt="Cliente">
-
-                    <h3>Carlos Henrique</h3>
-
-                    <div class="estrelas">★★★★★</div>
-
-                    <p>
-
-                        Excelente equipe. Muito carinho e profissionalismo.
-
-                    </p>
-
-                </article>
-
-                <article class="depoimento">
-
-                    <img src="imagens/cliente3.jpeg" alt="Cliente">
-
-                    <h3>Fernanda Souza</h3>
-
-                    <div class="estrelas">★★★★★</div>
-
-                    <p>
-
-                        Ambiente lindo, limpo e muito organizado.
-
-                    </p>
-
-                </article>
-
-                <article class="depoimento">
-
-                    <img src="imagens/cliente4.jpeg" alt="Cliente">
-
-                    <h3>Juliana Martins</h3>
-
-                    <div class="estrelas">★★★★★</div>
-
-                    <p>
-
-                        Atendimento nota mil. Recomendo para todos.
-
-                    </p>
-
-                </article>
-
-                <article class="depoimento">
-
-                    <img src="imagens/cliente5.jpeg" alt="Cliente">
-
-                    <h3>Ricardo Alves</h3>
-
-                    <div class="estrelas">★★★★★</div>
-
-                    <p>
-
-                        O melhor pet shop da cidade.
-
-                    </p>
-
-                </article>
-
-                <article class="depoimento">
-
-                    <img src="imagens/cliente6.jpeg" alt="Cliente">
-
-                    <h3>Patrícia Lima</h3>
-
-                    <div class="estrelas">★★★★★</div>
-
-                    <p>
-
-                        Meu pet ama vir para a Lilica Pet.
-
-                    </p>
-
-                </article>
-
-            </div>
+            </h2>
 
         </div>
 
-    </section>
+        <div class="contato-grid">
 
-    <!-- ================= CONTATO ================= -->
+            <!-- Informações -->
 
-    <section id="contato" class="contato">
+            <div class="informacoes">
 
-        <div class="container">
+                <h3>Lilica Pet</h3>
 
-            <div class="titulo">
+                <p>
 
-                <span>Contato</span>
+                    Cuidando do seu melhor amigo com carinho,
+                    dedicação e muito amor.
 
-                <h2>
+                </p>
 
-                    Agende um atendimento
+                <div class="info-item">
 
-                </h2>
-
-            </div>
-
-            <div class="contato-grid">
-
-                <div class="informacoes">
-
-                    <h3>Lilica Pet</h3>
+                    <strong>📍 Endereço</strong>
 
                     <p>
 
-                        Cuidando do seu melhor amigo com carinho,
-                        dedicação e muito amor.
+                        <a href="https://maps.google.com/?q=Rua+das+Patinhas+123+Joinville+SC"
+                            target="_blank">
+
+                            Rua das Patinhas, 123<br>
+                            Joinville - SC
+
+                        </a>
 
                     </p>
-
-                    <ul>
-
-                       <p>
-                            📍
-                            <a href="https://maps.google.com/?q=Rua+das+Patinhas+123+Joinville+SC" target="_blank"
-                                rel="noopener noreferrer">
-                                Rua das Patinhas, 123<br>
-                                Joinville - SC
-                            </a>
-                        </p>
-
-                        <p>
-                            📞
-                            <a href="tel:+5547999999999">
-                                (47) 99999-9999
-                            </a>
-                        </p>
-
-                        <p>
-                            📧
-                            <a href="mailto:contato@lilicapet.com.br">
-                                contato@lilicapet.com.br
-                            </a>
-                        </p>
-
-                        <li>
-
-                            🕒 Segunda à Sábado
-
-                            <br>
-
-                            08:00 às 18:00
-
-                        </li>
-
-                    </ul>
-
-                    <a href="https://wa.me/5547999999999" target="_blank" class="btn-whatsapp">
-
-                        <img src="imagens/whatsapp.png" alt="WhatsApp">
-
-                        Agendar pelo WhatsApp
-
-                    </a>
 
                 </div>
 
+                <div class="info-item">
+
+                    <strong>📞 Telefone</strong>
+
+                    <p>
+
+                        <a href="tel:+5547999999999">
+
+                            (47) 99999-9999
+
+                        </a>
+
+                    </p>
+
+                </div>
+
+                <div class="info-item">
+
+                    <strong>📧 E-mail</strong>
+
+                    <p>
+
+                        <a href="mailto:contato@lilicapet.com.br">
+
+                            contato@lilicapet.com.br
+
+                        </a>
+
+                    </p>
+
+                </div>
+
+                <div class="info-item">
+
+                    <strong>🕒 Horário</strong>
+
+                    <p>
+
+                        Segunda à Sábado<br>
+
+                        08:00 às 18:00
+
+                    </p>
+
+                </div>
+
+                <a href="https://wa.me/5547999999999"
+
+                    target="_blank"
+
+                    class="btn-whatsapp">
+
+                    <img src="imagens/whatsapp.png"
+
+                        alt="WhatsApp">
+
+                    Agendar pelo WhatsApp
+
+                </a>
+
+            </div>
+
+            <!-- Formulário -->
+
+            <div class="formulario">
+
+                <h3 class="titulo-formulario">
+
+                    Preencha o formulário
+
+                </h3>
+
                 <form id="formContato">
 
-                    <input type="text" id="nome" placeholder="Seu nome" required>
+                    <input
 
-                    <input type="email" id="email" placeholder="Seu e-mail" required>
+                        type="text"
 
-                    <input type="tel" id="telefone" placeholder="Telefone">
+                        id="nome"
 
-                    <textarea id="mensagem" rows="6" placeholder="Escreva sua mensagem..." required></textarea>
+                        placeholder="Seu nome"
+
+                        required>
+
+                    <input
+
+                        type="email"
+
+                        id="email"
+
+                        placeholder="Seu e-mail"
+
+                        required>
+
+                    <input
+
+                        type="tel"
+
+                        id="telefone"
+
+                        placeholder="Telefone">
+
+                    <textarea
+
+                        id="mensagem"
+
+                        rows="6"
+
+                        placeholder="Escreva sua mensagem..."
+
+                        required>
+
+                    </textarea>
 
                     <button type="submit">
 
@@ -554,9 +649,17 @@
 
             </div>
 
+            <!-- Mapa -->
+
             <div class="mapa">
 
-                <iframe src="https://www.google.com/maps?q=Joinville%20SC&output=embed" loading="lazy" allowfullscreen>
+                <iframe
+
+                    src="https://www.google.com/maps?q=Joinville%20SC&output=embed"
+
+                    loading="lazy"
+
+                    allowfullscreen>
 
                 </iframe>
 
@@ -564,159 +667,193 @@
 
         </div>
 
-    </section>
-    <!-- ================= RODAPÉ ================= -->
+    </div>
 
-    <footer class="footer">
+</section>
 
-        <div class="footer-background">
+<!-- ================= RODAPÉ ================= -->
 
-            <img src="imagens/rodape.png" alt="Rodapé Lilica Pet">
+<footer class="footer">
 
-        </div>
+    <div class="footer-background">
 
-        <div class="footer-overlay">
+        <img src="imagens/rodape.png" alt="Rodapé Lilica Pet">
 
-            <div class="container">
+    </div>
 
-                <div class="footer-grid">
+    <div class="footer-overlay">
 
-                    <!-- Logo -->
+        <div class="container">
 
-                    <div class="footer-logo">
+            <div class="footer-grid">
 
-                        <img src="imagens/logo lilica pet.png" alt="Lilica Pet">
+                <!-- Logo -->
 
-                        <p>
-                            Amor, carinho e cuidado<br>
-                            para o seu melhor amigo.
-                        </p>
+                <div class="footer-logo">
 
-                    </div>
-
-                    <!-- Menu -->
-
-                    <div class="footer-menu">
-
-                        <h3>Menu</h3>
-
-                        <ul>
-
-                            <li><a href="#home">Home</a></li>
-
-                            <li><a href="#sobre">Sobre</a></li>
-
-                            <li><a href="#servicos">Serviços</a></li>
-
-                            <li><a href="#galeria">Galeria</a></li>
-
-                            <li><a href="#depoimentos">Depoimentos</a></li>
-
-                            <li><a href="#contato">Contato</a></li>
-
-                        </ul>
-
-                    </div>
-
-                    <!-- Serviços -->
-
-                    <div class="footer-servicos">
-
-                        <h3>Serviços</h3>
-
-                        <ul>
-
-                            <li><a href="#banho">Banho e Tosa</a></li>
-
-                            <li><a href="#consulta">Consulta Veterinária</a></li>
-
-                            <li><a href="#loja">Loja Pet</a></li>
-
-                            <li><a href="#loja">Acessórios</a></li>
-
-                            <li><a href="#loja">Rações Premium</a></li>
-
-                        </ul>
-
-                    </div>
-
-                    <!-- Contato -->
-
-                    <div class="footer-contato">
-
-                        <h3>Contato</h3>
-                        <p>
-                            📍
-                            <a href="https://maps.google.com/?q=Rua+das+Patinhas+123+Joinville+SC" target="_blank"
-                                rel="noopener noreferrer">
-                                Rua das Patinhas, 123<br>
-                                Joinville - SC
-                            </a>
-                        </p>
-
-                        <p>
-                            📞
-                            <a href="tel:+5547999999999">
-                                (47) 99999-9999
-                            </a>
-                        </p>
-
-                        <p>
-                            📧
-                            <a href="mailto:contato@lilicapet.com.br">
-                                contato@lilicapet.com.br
-                            </a>
-                        </p>
-
-                        <div class="redes">
-
-                            <a href="https://wa.me/5547999999999" target="_blank">
-
-                                <img src="imagens/whatsapp.png" alt="WhatsApp">
-
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <div class="copyright">
+                    <img src="imagens/logo.png" alt="Logo  Pet">
 
                     <p>
 
-                        © 2026 Lilica Pet • Todos os direitos reservados.
+                        Amor, carinho e cuidado
+                        <br>
+                        para o seu melhor amigo.
 
                     </p>
 
                 </div>
 
+                <!-- Menu -->
+
+                <div class="footer-menu">
+
+                    <h3>Menu</h3>
+
+                    <ul>
+
+                        <li><a href="#home">Home</a></li>
+
+                        <li><a href="#sobre">Sobre</a></li>
+
+                        <li><a href="#servicos">Serviços</a></li>
+
+                        <li><a href="#galeria">Galeria</a></li>
+
+                        <li><a href="#depoimentos">Depoimentos</a></li>
+
+                        <li><a href="#contato">Contato</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Serviços -->
+
+                <div class="footer-servicos">
+
+                    <h3>Serviços</h3>
+
+                    <ul>
+
+                        <li><a href="#banho">Banho e Tosa</a></li>
+
+                        <li><a href="#consulta">Consulta Veterinária</a></li>
+
+                        <li><a href="#loja">Loja Pet</a></li>
+
+                        <li><a href="#loja">Acessórios</a></li>
+
+                        <li><a href="#loja">Rações Premium</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Contato -->
+
+                <div class="footer-contato">
+
+                    <h3>Contato</h3>
+
+                    <p>
+
+                        📍
+
+                        <a href="https://maps.google.com/?q=Rua+das+Patinhas+123+Joinville+SC"
+
+                            target="_blank">
+
+                            Rua das Patinhas, 123
+                            <br>
+                            Joinville - SC
+
+                        </a>
+
+                    </p>
+
+                    <p>
+
+                        📞
+
+                        <a href="tel:+5547999999999">
+
+                            (47) 99999-9999
+
+                        </a>
+
+                    </p>
+
+                    <p>
+
+                        📧
+
+                        <a href="mailto:contato@lilicapet.com.br">
+
+                            contato@lilicapet.com.br
+
+                        </a>
+
+                    </p>
+
+                    <div class="redes">
+
+                        <a href="https://wa.me/5547999999999"
+
+                            target="_blank">
+
+                            <img src="imagens/whatsapp.png"
+
+                                alt="WhatsApp">
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="copyright">
+
+                <p>
+
+                    © 2026 Lilica Pet • Todos os direitos reservados.
+
+                </p>
+
             </div>
 
         </div>
 
-    </footer>
+    </div>
 
-    <!-- BOTÃO VOLTAR AO TOPO -->
+</footer>
 
-    <a href="#home" class="voltar-topo">
+<!-- BOTÃO VOLTAR AO TOPO -->
 
-        ↑
+<a href="#home" class="voltar-topo">
 
-    </a>
+    ↑
 
-    <!-- BOTÃO FLUTUANTE WHATSAPP -->
+</a>
 
-    <a href="https://wa.me/5547999999999" class="whatsapp-fixo" target="_blank">
+<!-- BOTÃO WHATSAPP FIXO -->
 
-        <img src="imagens/whatsapp.png" alt="WhatsApp">
+<a href="https://wa.me/5547999999999"
 
-    </a>
+    class="whatsapp-fixo"
 
-    <!-- JavaScript -->
+    target="_blank">
 
-    <script src="js/script.js"></script>
+    <img src="imagens/whatsapp.png"
+
+        alt="WhatsApp">
+
+</a>
+
+<!-- JavaScript -->
+
+<script src="js/script.js"></script>
 
 </body>
 

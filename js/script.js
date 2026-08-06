@@ -1,25 +1,49 @@
-/* ==========================================
-   LILICA PET
-   script.js
-========================================== */
+// ======================================================
+// MENU HAMBÚRGUER
+// ======================================================
 
-/*==========================================
-  ROLAGEM SUAVE DOS LINKS DO MENU
-==========================================*/
+const menuToggle = document.querySelector(".menu-toggle");
+const menu = document.querySelector(".menu");
 
-document.querySelectorAll('a[href^="#"]').forEach(link => {
+if(menuToggle){
 
-    link.addEventListener("click", function (e) {
+    menuToggle.addEventListener("click", ()=>{
 
-        e.preventDefault();
+        menu.classList.toggle("ativo");
 
-        const destino = document.querySelector(this.getAttribute("href"));
+    });
 
-        if (destino) {
+}
+
+// Fecha o menu ao clicar em um link
+
+document.querySelectorAll(".menu a").forEach(link=>{
+
+    link.addEventListener("click", ()=>{
+
+        menu.classList.remove("ativo");
+
+    });
+
+});
+
+// ======================================================
+// SCROLL SUAVE
+// ======================================================
+
+document.querySelectorAll('a[href^="#"]').forEach(link=>{
+
+    link.addEventListener("click", function(e){
+
+        const destino=document.querySelector(this.getAttribute("href"));
+
+        if(destino){
+
+            e.preventDefault();
 
             destino.scrollIntoView({
 
-                behavior: "smooth"
+                behavior:"smooth"
 
             });
 
@@ -29,268 +53,155 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
 
 });
 
-/*==========================================
-  HEADER AO ROLAR A PÁGINA
-==========================================*/
+// ======================================================
+// BOTÃO VOLTAR AO TOPO
+// ======================================================
 
-const header = document.querySelector(".header");
+const voltar=document.querySelector(".voltar-topo");
 
-window.addEventListener("scroll", () => {
+window.addEventListener("scroll",()=>{
 
-    if (window.scrollY > 80) {
+    if(window.scrollY>500){
 
-        header.style.background = "#ffffff";
+        voltar.style.opacity="1";
 
-        header.style.boxShadow = "0 8px 25px rgba(0,0,0,.10)";
+        voltar.style.visibility="visible";
 
-    } else {
+    }else{
 
-        header.style.background = "rgba(255,255,255,.95)";
+        voltar.style.opacity="0";
 
-        header.style.boxShadow = "0 5px 15px rgba(0,0,0,.08)";
+        voltar.style.visibility="hidden";
 
     }
 
 });
 
-/*==========================================
-        CONTADORES ANIMADOS
-==========================================*/
+// ======================================================
+// CONTADORES ANIMADOS
+// ======================================================
 
-const counters = document.querySelectorAll(".contador");
+const contadores = document.querySelectorAll(".contador");
 
-const observer = new IntersectionObserver((entries) => {
+const iniciarContadores = () => {
+  contadores.forEach(contador => {
+    const alvo = Number(contador.dataset.target);
+    const ehEstrela = contador.classList.contains("estrelas");
+    const duracao = ehEstrela ? 1200 : 1800;
+    const inicio = performance.now();
 
-    entries.forEach(entry => {
+    const atualizar = tempoAtual => {
+      const progresso = Math.min((tempoAtual - inicio) / duracao, 1);
+      const valorAtual = Math.floor(progresso * alvo);
 
-        if (entry.isIntersecting) {
+      if (ehEstrela) {
+        contador.textContent = "★".repeat(valorAtual);
+      } else if (alvo === 100) {
+        contador.textContent = `${valorAtual}%`;
+      } else {
+        contador.textContent = valorAtual;
+      }
 
-            const counter = entry.target;
+      if (progresso < 1) {
+        requestAnimationFrame(atualizar);
+      } else {
+        if (ehEstrela) {
+          contador.textContent = "★★★★★";
+        } else if (alvo === 100) {
+          contador.textContent = "100%";
+        } else {
+          contador.textContent = alvo;
+        }
+      }
+    };
 
-            const target = Number(counter.dataset.target);
+    requestAnimationFrame(atualizar);
+  });
+};
 
-            let count = 0;
+const indicadores = document.querySelector(".indicadores");
 
-            const speed = target / 80;
+if (indicadores) {
+  const observador = new IntersectionObserver(entradas => {
+    entradas.forEach(entrada => {
+      if (entrada.isIntersecting) {
+        iniciarContadores();
+        observador.disconnect();
+      }
+    });
+  });
 
-            function updateCounter() {
+  observador.observe(indicadores);
+}
 
-                count += speed;
+// ======================================================
+// ANIMAÇÃO AO ROLAR
+// ======================================================
 
-                if (count < target) {
+const elementos=document.querySelectorAll(
 
-                    counter.innerText = Math.ceil(count);
+".card, .depoimento, .sobre-imagem, .sobre-texto"
 
-                    requestAnimationFrame(updateCounter);
+);
 
-                } else {
+const revelar=()=>{
 
-                    if (target === 1500) {
+    elementos.forEach(el=>{
 
-                        counter.innerText = "1500+";
+        const topo=el.getBoundingClientRect().top;
 
-                    }
+        const tela=window.innerHeight*0.85;
 
-                    else if (target === 5) {
+        if(topo<tela){
 
-                        counter.innerText = "★★★★★";
-
-                    }
-
-                    else if (target === 100) {
-
-                        counter.innerText = "100%";
-
-                    }
-
-                }
-
-            }
-
-            updateCounter();
-
-            observer.unobserve(counter);
+            el.classList.add("mostrar");
 
         }
 
     });
 
-});
-
-counters.forEach(counter => {
-
-    observer.observe(counter);
-
-});
-
-/*==========================================
-  BOTÃO VOLTAR AO TOPO
-==========================================*/
-
-const voltarTopo = document.querySelector(".voltar-topo");
-
-window.addEventListener("scroll", () => {
-
-    if (window.scrollY > 500) {
-
-        voltarTopo.style.opacity = "1";
-
-        voltarTopo.style.visibility = "visible";
-
-    } else {
-
-        voltarTopo.style.opacity = "0";
-
-        voltarTopo.style.visibility = "hidden";
-
-    }
-
-});
-
-/*==========================================
-  VALIDAÇÃO DO FORMULÁRIO
-==========================================*/
-
-const formulario = document.getElementById("formContato");
-
-formulario.addEventListener("submit", function (e) {
-
-    e.preventDefault();
-
-    const nome = document.getElementById("nome").value.trim();
-
-    const email = document.getElementById("email").value.trim();
-
-    const telefone = document.getElementById("telefone").value.trim();
-
-    const mensagem = document.getElementById("mensagem").value.trim();
-
-    if (nome === "") {
-
-        alert("Por favor, informe seu nome.");
-
-        return;
-
-    }
-
-    if (email === "") {
-
-        alert("Por favor, informe seu e-mail.");
-
-        return;
-
-    }
-
-    const emailValido = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-    if (!emailValido.test(email)) {
-
-        alert("Digite um e-mail válido.");
-
-        return;
-
-    }
-
-    if (mensagem === "") {
-
-        alert("Escreva uma mensagem.");
-
-        return;
-
-    }
-
-    alert("Mensagem enviada com sucesso! Em breve entraremos em contato.");
-
-    formulario.reset();
-
-});
-
-/*==========================================
-  ANIMAÇÃO AO APARECER NA TELA
-==========================================*/
-
-const elementos = document.querySelectorAll(
-
-    ".card, .depoimento, .card-indicador"
-
-);
-
-const observador = new IntersectionObserver(
-
-    (entradas) => {
-
-        entradas.forEach((entrada) => {
-
-            if (entrada.isIntersecting) {
-
-                entrada.target.style.opacity = "1";
-
-                entrada.target.style.transform = "translateY(0px)";
-
-            }
-
-        });
-
-    },
-
-    {
-
-        threshold: 0.2
-
-    }
-
-);
-
-elementos.forEach((elemento) => {
-
-    elemento.style.opacity = "0";
-
-    elemento.style.transform = "translateY(40px)";
-
-    elemento.style.transition = "all .7s ease";
-
-    observador.observe(elemento);
-
-});
-
-/*==========================================
-  ANO AUTOMÁTICO NO RODAPÉ
-==========================================*/
-
-const ano = new Date().getFullYear();
-
-const copyright = document.querySelector(".copyright p");
-
-if (copyright) {
-
-    copyright.innerHTML = `© ${ano} Lilica Pet • Todos os direitos reservados.`;
-
 }
 
-/*==========================================
-      MENU HAMBÚRGUER
-==========================================*/
+window.addEventListener("scroll",revelar);
 
-const menuToggle = document.querySelector(".menu-toggle");
-const menu = document.querySelector(".menu");
+window.addEventListener("load",revelar);
 
-if (menuToggle && menu) {
+// ======================================================
+// FORMULÁRIO
+// ======================================================
 
-    menuToggle.addEventListener("click", () => {
+const formulario=document.getElementById("formContato");
 
-        menu.classList.toggle("active");
+if(formulario){
 
-    });
+    formulario.addEventListener("submit",(e)=>{
 
-    // Fecha o menu ao clicar em um link
-    document.querySelectorAll(".menu a").forEach(link => {
+        e.preventDefault();
 
-        link.addEventListener("click", () => {
+        alert("Mensagem enviada com sucesso! Em breve entraremos em contato.");
 
-            menu.classList.remove("active");
-
-        });
+        formulario.reset();
 
     });
 
 }
+
+// ======================================================
+// HEADER FIXO
+// ======================================================
+
+const header=document.querySelector(".header");
+
+window.addEventListener("scroll",()=>{
+
+    if(window.scrollY>80){
+
+        header.classList.add("header-scroll");
+
+    }else{
+
+        header.classList.remove("header-scroll");
+
+    }
+
+});

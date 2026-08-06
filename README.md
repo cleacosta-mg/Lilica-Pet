@@ -73,7 +73,7 @@ O projeto possui:
 
 # 📂 Estrutura do Projeto
 
-Lilica Pet/
+Lilica-Pet/
 │
 ├── css/
 │   └── style.css
