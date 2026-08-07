@@ -2,6 +2,10 @@
 
 Landing Page desenvolvida para um pet shop fictício como projeto prático do curso **Introdução à Programação Front-End e Back-End** do **SCTEC – Carreira Tech – SENAI/SC**.
 
+## 🌐 Acesse o projeto
+
+[Ver Lilica Pet no GitHub Pages](https://cleacosta-mg.github.io/Lilica-Pet/)
+
 
 # 📌 Informações do Projeto
 
@@ -80,6 +84,7 @@ Lilica-Pet/
 │
 ├── imagens/
 │   ├── banho-e-tosa.jpeg
+│   ├── banner-celular.png
 │   ├── banner-principal.png
 │   ├── cliente1.jpeg
 │   ├── cliente2.jpeg
@@ -88,16 +93,16 @@ Lilica-Pet/
 │   ├── cliente5.jpeg
 │   ├── cliente6.jpeg
 │   ├── consulta-veterinaria.jpeg
-│   ├── dachshund.jpeg
 │   ├── golden.jpeg
 │   ├── husky.jpeg
-│   ├── logo lilica pet.png
-│   ├── loja-pet.jpeg
+│   ├── logo.png
+│   ├── loja.jpeg
 │   ├── nossa-historia.jpeg
 │   ├── persa.jpeg
 │   ├── poodle.jpeg
 │   ├── rodape.png
-│   ├── shih-tzu.jpeg
+│   ├── salsicha.jpeg
+│   ├── shihtzu.jpeg
 │   └── whatsapp.png
 │
 ├── js/
@@ -107,14 +112,13 @@ Lilica-Pet/
 └── README.md
 
 
-# 💻 Como Executar
+# 💻 Como Executar Localmente 
 
 1. Faça o download do projeto.
 2. Extraia os arquivos.
 3. Abra a pasta do projeto.
 4. Execute o arquivo **index.html** em qualquer navegador moderno.
 
-Ou acesse a versão publicada no GitHub Pages.
 
 
 # 📱 Responsividade
